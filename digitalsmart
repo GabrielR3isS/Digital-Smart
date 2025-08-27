@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Smart</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white font-sans">
+  
+  <!-- Navbar -->
+  <header class="flex justify-between items-center p-6 border-b border-gray-800">
+    <h1 class="text-2xl font-bold">Digital Smart</h1>
+    <nav class="space-x-6">
+      <a href="#home" class="hover:text-gray-400">Início</a>
+      <a href="#sobre" class="hover:text-gray-400">Sobre</a>
+      <a href="#servicos" class="hover:text-gray-400">Serviços</a>
+      <a href="#contato" class="hover:text-gray-400">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="h-screen flex flex-col justify-center items-center text-center px-6">
+    <h2 class="text-5xl font-bold mb-4">Bem-vindo à <span class="text-gray-400">Digital Smart</span></h2>
+    <p class="text-lg text-gray-300 max-w-xl">Soluções digitais minimalistas e inteligentes para o seu negócio.</p>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="py-20 px-6 text-center">
+    <h3 class="text-3xl font-semibold mb-6">Sobre Nós</h3>
+    <p class="text-gray-300 max-w-2xl mx-auto">
+      A <strong>Digital Smart</strong> nasceu com a ideia de simplificar a tecnologia. 
+      Criamos soluções digitais modernas, minimalistas e eficientes para ajudar empresas e pessoas a crescerem no mundo online.
+    </p>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="py-20 px-6 text-center bg-gray-900">
+    <h3 class="text-3xl font-semibold mb-12">Nossos Serviços</h3>
+    <div class="grid md:grid-cols-3 gap-10 max-w-5xl mx-auto">
+      <div class="p-6 border border-gray-700 rounded-lg">
+        <h4 class="text-xl font-bold mb-3">Criação de Sites</h4>
+        <p class="text-gray-400">Sites rápidos, modernos e responsivos para sua marca.</p>
+      </div>
+      <div class="p-6 border border-gray-700 rounded-lg">
+        <h4 class="text-xl font-bold mb-3">Identidade Visual</h4>
+        <p class="text-gray-400">Logos e designs minimalistas que transmitem confiança.</p>
+      </div>
+      <div class="p-6 border border-gray-700 rounded-lg">
+        <h4 class="text-xl font-bold mb-3">Marketing Digital</h4>
+        <p class="text-gray-400">Estratégias inteligentes para destacar sua presença online.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-20 px-6 text-center">
+    <h3 class="text-3xl font-semibold mb-6">Fale Conosco</h3>
+    <p class="text-gray-300 mb-6">Entre em contato e descubra como podemos ajudar você a crescer no digital.</p>
+    <a href="mailto:contato@digitalsmart.com" 
+       class="px-6 py-3 bg-white text-black font-semibold rounded-lg hover:bg-gray-300">
+      Enviar E-mail
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 border-t border-gray-800 text-gray-500 text-sm">
+    © 2025 Digital Smart. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
